@@ -1,73 +1,46 @@
-# Welcome to your Lovable project
+<p align="center">
+  <img src="sola.png" width="180" alt="SolarScan Logo" />
+</p>
 
-## Project info
+# ☀️ SolarScan
 
-**URL**: https://lovable.dev/projects/8977ade3-30e1-4312-9046-8ea2d23bd116
+**SolarScan** is a smart web app that helps users analyze their electricity bills and discover how much solar power they need to slash their energy costs ⚡  
 
-## How can I edit this code?
+Built with **React + TypeScript**, **SolarScan** combines clean design with powerful solar analytics — powered by a custom **[SolarScan API backend](https://github.com/MuneebAbro/SolarScan)** for advanced bill parsing and solar recommendations.
 
-There are several ways of editing your application.
 
-**Use Lovable**
+---
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/8977ade3-30e1-4312-9046-8ea2d23bd116) and start prompting.
+## 🚀 Features
+- 💡 Enter monthly bill data for instant analysis  
+- ☀️ Calculate recommended solar kW  
+- 📈 View cost breakdowns and potential savings  
+- 🔆 Responsive and modern UI powered by Tailwind CSS  
+- 🧠 Simple yet intelligent solar estimation logic  
 
-Changes made via Lovable will be committed automatically to this repo.
+---
 
-**Use your preferred IDE**
+## 🛠️ Tech Stack
+- **React (Vite)**  
+- **TypeScript**  
+- **Tailwind CSS**  
+- **shadcn/ui**  
+- **Chart.js**  
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+---
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+## 🎯 Project Goals
+- Make solar planning effortless for everyday users  
+- Visualize energy costs and savings clearly  
+- Promote clean energy awareness through tech  
 
-Follow these steps:
+---
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+## 👨‍💻 Author
+**Muneeb Abro**  
+Crafted with ☀️ passion and 💻 caffeine.  
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+---
 
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
-
-**Edit a file directly in GitHub**
-
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/8977ade3-30e1-4312-9046-8ea2d23bd116) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+## 📜 License
+Open source under the [MIT License](LICENSE).
